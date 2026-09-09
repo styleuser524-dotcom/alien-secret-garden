@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALIEN — Secret Garden</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; min-height:100vh; overflow-x:hidden;
+  font-family:Georgia,"Times New Roman",serif;
+  color:#24402b;
+  background:linear-gradient(#bfe9ff 0%,#e9f8d8 52%,#79b85c 100%);
+}
+.sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+.sun{position:absolute;right:8%;top:5%;width:110px;height:110px;border-radius:50%;
+background:#ffe98a;box-shadow:0 0 55px #fff3a8}
+.cloud{position:absolute;font-size:55px;opacity:.55}
+.c1{top:8%;left:5%}.c2{top:18%;right:20%}.c3{top:32%;left:30%}
+.container{position:relative;z-index:2;max-width:900px;margin:auto;padding:30px 18px 70px;text-align:center}
+.card{
+background:rgba(255,255,255,.72);backdrop-filter:blur(8px);
+border:2px solid rgba(255,255,255,.8);border-radius:30px;
+padding:32px 22px;margin:18px auto;box-shadow:0 18px 45px rgba(40,80,35,.18)
+}
+h1{font-size:clamp(3.5rem,12vw,7rem);margin:8px 0 0;letter-spacing:.16em;color:#315c36}
+.subtitle{font-size:clamp(1rem,3vw,1.35rem);letter-spacing:.18em}
+.glow{font-size:1.5rem;color:#a25d42;margin:22px 0;font-weight:bold}
+.message{font-size:clamp(1.15rem,3vw,1.55rem);line-height:1.7;margin:16px auto;max-width:700px}
+.quote{font-style:italic;font-size:1.15rem;margin:22px auto;padding:18px;border-radius:20px;background:rgba(255,250,208,.65)}
+.flowers{display:flex;justify-content:center;gap:35px;flex-wrap:wrap;margin:25px 0 5px}
+.flower{position:relative;width:100px;height:130px}
+.stem{position:absolute;bottom:0;left:48px;width:7px;height:90px;background:#4f8b45;border-radius:10px}
+.leaf{position:absolute;width:45px;height:22px;background:#5e9e50;border-radius:100% 0 100% 0;bottom:45px;left:10px;transform:rotate(20deg)}
+.leaf.r{left:55px;transform:scaleX(-1) rotate(20deg)}
+.sunflower{position:absolute;top:5px;left:20px;width:65px;height:65px;border-radius:50%;
+background:#f7c928;box-shadow:0 0 0 12px #f3bd25,0 0 0 22px #e7aa20}
+.sunflower:after{content:"";position:absolute;inset:20px;border-radius:50%;background:#6b4825}
+.lily{position:absolute;top:8px;left:17px;width:72px;height:58px}
+.lily span{position:absolute;width:38px;height:60px;background:#fffafc;border-radius:80% 20% 80% 20%;transform-origin:bottom center}
+.lily span:nth-child(1){left:17px;transform:rotate(0)}
+.lily span:nth-child(2){left:17px;transform:rotate(60deg)}
+.lily span:nth-child(3){left:17px;transform:rotate(120deg)}
+.lily span:nth-child(4){left:17px;transform:rotate(180deg)}
+.lily span:nth-child(5){left:17px;transform:rotate(240deg)}
+.lily span:nth-child(6){left:17px;transform:rotate(300deg)}
+.lily:after{content:"";position:absolute;left:31px;top:25px;width:14px;height:14px;border-radius:50%;background:#f1c84b}
+.butterfly{position:fixed;font-size:30px;animation:float 9s ease-in-out infinite;z-index:1}
+.b1{left:7%;top:48%}.b2{right:8%;top:63%;animation-delay:2s}.b3{left:78%;top:38%;animation-delay:4s}
+@keyframes float{0%,100%{transform:translate(0,0) rotate(-5deg)}50%{transform:translate(-25px,-45px) rotate(8deg)}}
+.safe{background:linear-gradient(135deg,rgba(255,246,226,.9),rgba(236,255,238,.9));border-color:#d5ebd1}
+.safe h2{font-size:clamp(1.8rem,5vw,2.6rem);color:#547c58}
+.signature{font-size:1rem;letter-spacing:.25em;color:#735d70;margin-top:35px}
+.footer{font-size:.9rem;opacity:.75;margin-top:25px}
+</style>
+</head>
+<body>
+<div class="sky">
+  <div class="sun"></div><div class="cloud c1">☁️</div><div class="cloud c2">☁️</div><div class="cloud c3">☁️</div>
+  <div class="butterfly b1">🦋</div><div class="butterfly b2">🦋</div><div class="butterfly b3">🦋</div>
+</div>
+
+<main class="container">
+  <section class="card">
+    <div class="subtitle">🌿 YOUR SECRET GARDEN 🌿</div>
+    <h1>ALIEN</h1>
+    <div class="glow">✨ PROUD OF YOU ✨</div>
+    <div class="flowers">
+      <div class="flower"><div class="sunflower"></div><div class="stem"></div><div class="leaf"></div><div class="leaf r"></div></div>
+      <div class="flower"><div class="lily"><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="stem"></div><div class="leaf"></div><div class="leaf r"></div></div>
+      <div class="flower"><div class="sunflower"></div><div class="stem"></div><div class="leaf"></div><div class="leaf r"></div></div>
+    </div>
+  </section>
+
+  <section class="card safe">
+    <h2>🤍 YOU ARE IN SAFE HANDS 🤍</h2>
+    <p class="message">ALIEN, you don't have to carry everything alone.</p>
+    <p class="message">You deserve kindness, patience, understanding, and peace.</p>
+    <p class="message">You are safe to be yourself. You are safe to grow. You are safe to dream.</p>
+    <p class="message">Never forget that your feelings matter, your voice matters, and <strong>YOU MATTER.</strong></p>
+  </section>
+
+  <section class="card">
+    <div class="quote">“You are doing better than you think.”</div>
+    <div class="quote">“Your heart deserves peace.”</div>
+    <div class="quote">“You are allowed to start again.”</div>
+    <div class="quote">“Your dreams deserve a chance.”</div>
+    <div class="quote">“Keep going. Keep growing.”</div>
+    <div class="quote">“Even the smallest steps can lead to the most beautiful places.”</div>
+  </section>
+
+  <section class="card">
+    <div class="glow">🌻 PROUD OF YOU, ALIEN 🌻</div>
+    <p class="message">One day you'll look back and realize how far you've come.</p>
+    <p class="message">And I hope you're incredibly proud of the girl who kept going.</p>
+    <p class="message">Keep blooming. Your story is still being written.</p>
+    <div class="signature">DIRECTED BY WITCH 🧙‍♀️</div>
+  </section>
+
+  <div class="footer">Made as a little corner of peace for ALIEN 🌿</div>
+</main>
+</body>
+</html>
