@@ -61,7 +61,9 @@ const wishes = [
   "May every brave step you take bring you closer to a life you love.",
   "May your heart feel lighter, your laughter louder, and your days brighter.",
   "May the right doors open, and may you have the courage to walk through them.",
-  "Celebrate the little moments together.",
+  "May we always choose each other.",
+  "May our love grow stronger every day.",
+  "Let's make beautiful memories together.",
   "May you be surrounded by people who see your worth and celebrate your light.",
   "May you give yourself the same kindness you so freely give to others.",
   "May ordinary moments become memories you keep close for years.",
@@ -71,10 +73,9 @@ const wishes = [
   "May your dreams grow bigger than your fears.",
   "Never let a small misunderstanding become a big distance.",
   "May you always remember: you are allowed to begin again.",
-  "May happiness find you in places you never thought to look.",
-  "May your efforts bloom into something wonderful.",
+  "Even on our worst days, let's remember that we are on the same team.",
   "Remember why you fell in love..Be each other's safe place.",
-  "May you never run out of reasons to smile at the sky."
+  "Among all the people in this world, let's never forget why we chose each other."
 ];
 let lastWish = -1, wishNumber = 1;
 document.getElementById("wishButton").addEventListener("click", () => {
