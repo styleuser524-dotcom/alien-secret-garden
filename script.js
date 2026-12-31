@@ -67,7 +67,6 @@ const wishes = [
   "May ordinary moments become memories you keep close for years.",
   "May this year surprise you in the loveliest ways.",
   "Always choose each other, even on difficult days.",
-  "May you trust your timing. Beautiful things are still finding their way to you.",
   "May you have peace in your pauses and strength in your beginnings.",
   "May your dreams grow bigger than your fears.",
   "Never let a small misunderstanding become a big distance.",
